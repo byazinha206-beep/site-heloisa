@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> minha primeira página</title>
+</head>
+ <!--corpo da página-->
+<body style="background-color: rgb(93, 210, 240);">
+    <h1 style="background-color: rgb(8, 4, 236); text-align: center;">olá, frozen!</h1>
+    <hr>
+    <h2  style="font-family: Verdana, Geneva, Tahoma, sans-serif;">olá, alsa,anna!</h2>
+    <h3 style="text-align: center;"> olá, mundo!</h3>
+    <h4>olá, frozen</h4>
+    <h5>olá, elsa!</h5>
+    <h6>olá, anna!</h6>
+
+    <p style="color:rgba(255, 253, 253, 0); font-size: 20px">
+        Frozen – Uma Aventura Congelante é da Disney.
+
+Diretores (os autores principais do filme):
+
+Chris Buck
+
+Jennifer Lee (ela também é roteirista)
+
+Roteiro / História:
+
+Jennifer Lee foi a principal roteirista (autor da história final)
+
+Baseado livremente no conto “A Rainha da Neve” (The Snow Queen)
+— escrito por Hans Christian Andersen em 1844
+
+Produtor:
+
+Peter Del Vecho
+
+Estúdio:
+
+Walt Disney Animation Studios
+
+Ano de lançamento:
+
+2013
+Compositores (autores da música):
+
+Kristen Anderson-Lopez
+
+Robert Lopez
+
+Interpretação original (inglês):
+
+Idina Menzel (voz da Elsa)
+
+Versão brasileira “Livre Estou”:
+
+Giovanna Ewbank (dublagem falada)
+
+Taryn Szpilman (cantora da versão musical)
+
+❄️ 3. AUTOR DA PALAVRA “Frozen”
+
+A palavra “Frozen” é inglês antigo → vem de “to freeze” (congelar).
+
+Origem:
+
+Do inglês antigo: “freosan”
+
+Do germânico antigo: relacionado a palavras como frius (frio)
+
+Não existe “um autor”, porque é uma palavra que evoluiu com o tempo na língua inglesa.
+    <img src="https://lumiere-a.akamaihd.net/v1/images/pp_frozen_herobanner_20501_185ef872.jpeg?region=244,0,1560,878" width="550" height="600">
+    <img src="2.jpg">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmNQePbs1zTPVtKac4Nq5Y59ud4PxoAYuz9g&s"width="500" height="600"
+    
+</body>
+</html>
